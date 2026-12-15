@@ -1,0 +1,8 @@
+{
+  "dataset": "ip",
+  "seed": 345,
+  "backbone": "cnn2d",
+  "epochs": 100,
+  "limit_test": 12000,
+  "out_dir": "runs/ip_cnn2d_s345"
+}

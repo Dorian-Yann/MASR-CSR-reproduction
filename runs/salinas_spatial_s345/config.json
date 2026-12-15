@@ -1,0 +1,7 @@
+{
+  "dataset": "salinas",
+  "seed": 345,
+  "epochs": 100,
+  "limit_test": 12000,
+  "out_dir": "runs/salinas_spatial_s345"
+}

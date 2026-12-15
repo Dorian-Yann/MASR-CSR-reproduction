@@ -1,0 +1,121 @@
+{
+  "dataset": "ip",
+  "rows": [
+    {
+      "kind": "dead",
+      "severity": 1,
+      "masked_entries": 12000,
+      "mae_median": 1791.9498291015625,
+      "mae_msae": 1392.2628173828125,
+      "mae_ssmae": 517.8392944335938,
+      "rmse_median": 598.7272338867188,
+      "rmse_msae": 539.4193725585938,
+      "rmse_ssmae": 256.526611328125,
+      "corrupted_mae": 66039.2421875
+    },
+    {
+      "kind": "dead",
+      "severity": 2,
+      "masked_entries": 23997,
+      "mae_median": 3794.349853515625,
+      "mae_msae": 1186.2587890625,
+      "mae_ssmae": 2208.39697265625,
+      "rmse_median": 1586.043212890625,
+      "rmse_msae": 541.3995971679688,
+      "rmse_ssmae": 1508.439453125,
+      "corrupted_mae": 65135.34375
+    },
+    {
+      "kind": "dead",
+      "severity": 3,
+      "masked_entries": 35978,
+      "mae_median": 5218.70361328125,
+      "mae_msae": 1581.900634765625,
+      "mae_ssmae": 1295.0150146484375,
+      "rmse_median": 2466.720947265625,
+      "rmse_msae": 641.6531372070312,
+      "rmse_ssmae": 688.1861572265625,
+      "corrupted_mae": 70999.2890625
+    },
+    {
+      "kind": "stripe",
+      "severity": 1,
+      "masked_entries": 0
+    },
+    {
+      "kind": "stripe",
+      "severity": 2,
+      "masked_entries": 0
+    },
+    {
+      "kind": "stripe",
+      "severity": 3,
+      "masked_entries": 5,
+      "mae_median": 10498.9462890625,
+      "mae_msae": 9039.771484375,
+      "mae_ssmae": 11695.3720703125,
+      "rmse_median": 2162.2744140625,
+      "rmse_msae": 2134.8486328125,
+      "rmse_ssmae": 2850.325927734375,
+      "corrupted_mae": 25039.16796875
+    },
+    {
+      "kind": "offset",
+      "severity": 1,
+      "masked_entries": 0
+    },
+    {
+      "kind": "offset",
+      "severity": 2,
+      "masked_entries": 0
+    },
+    {
+      "kind": "offset",
+      "severity": 3,
+      "masked_entries": 7,
+      "mae_median": 6967.9287109375,
+      "mae_msae": 13209.6669921875,
+      "mae_ssmae": 24790.232421875,
+      "rmse_median": 1517.9984130859375,
+      "rmse_msae": 3241.519775390625,
+      "rmse_ssmae": 6091.2216796875,
+      "corrupted_mae": 26631.837890625
+    },
+    {
+      "kind": "mixed",
+      "severity": 1,
+      "masked_entries": 6000,
+      "mae_median": 1995.7449951171875,
+      "mae_msae": 2129.033935546875,
+      "mae_ssmae": 935.79833984375,
+      "rmse_median": 710.0261840820312,
+      "rmse_msae": 797.1183471679688,
+      "rmse_ssmae": 423.6591491699219,
+      "corrupted_mae": 68595.03125
+    },
+    {
+      "kind": "mixed",
+      "severity": 2,
+      "masked_entries": 12000,
+      "mae_median": 2386.587890625,
+      "mae_msae": 1558.9444580078125,
+      "mae_ssmae": 822.337158203125,
+      "rmse_median": 719.4178466796875,
+      "rmse_msae": 663.7991333007812,
+      "rmse_ssmae": 377.35028076171875,
+      "corrupted_mae": 63292.375
+    },
+    {
+      "kind": "mixed",
+      "severity": 3,
+      "masked_entries": 18000,
+      "mae_median": 4897.78955078125,
+      "mae_msae": 2066.29833984375,
+      "mae_ssmae": 1188.91845703125,
+      "rmse_median": 1406.1396484375,
+      "rmse_msae": 741.6541748046875,
+      "rmse_ssmae": 534.1299438476562,
+      "corrupted_mae": 53877.46875
+    }
+  ]
+}

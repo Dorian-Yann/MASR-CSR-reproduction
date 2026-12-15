@@ -1,0 +1,338 @@
+{
+  "dataset": "ip",
+  "severities": [
+    1,
+    2,
+    3
+  ],
+  "backbones": {
+    "ssftt": [
+      {
+        "severity": 1,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      },
+      {
+        "severity": 1,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.5840475774007347,
+        "ece": 0.35669035686987016,
+        "mean_confidence": 0.9407378435134888,
+        "brier": 0.7551831007003784
+      },
+      {
+        "severity": 1,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5955920937554662,
+        "ece": 0.3432866391944618,
+        "mean_confidence": 0.9388788342475891,
+        "brier": 0.7295429110527039
+      },
+      {
+        "severity": 1,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.2623753716984432,
+        "ece": 0.6014513789888067,
+        "mean_confidence": 0.8638267517089844,
+        "brier": 1.3046739101409912
+      },
+      {
+        "severity": 1,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.10460031485044603,
+        "ece": 0.6812898555308846,
+        "mean_confidence": 0.7858901023864746,
+        "brier": 1.4982922077178955
+      },
+      {
+        "severity": 1,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      },
+      {
+        "severity": 2,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      },
+      {
+        "severity": 2,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.5445163547315025,
+        "ece": 0.3849813468247334,
+        "mean_confidence": 0.9294977188110352,
+        "brier": 0.8166536092758179
+      },
+      {
+        "severity": 2,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5592093755466153,
+        "ece": 0.37602949771656746,
+        "mean_confidence": 0.9346858859062195,
+        "brier": 0.8001343607902527
+      },
+      {
+        "severity": 2,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.043729228616407205,
+        "ece": 0.7179258873261666,
+        "mean_confidence": 0.7616552114486694,
+        "brier": 1.5017610788345337
+      },
+      {
+        "severity": 2,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.2840650690921812,
+        "ece": 0.5151987394472092,
+        "mean_confidence": 0.7992637157440186,
+        "brier": 1.167679786682129
+      },
+      {
+        "severity": 2,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      },
+      {
+        "severity": 3,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      },
+      {
+        "severity": 3,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.4631799895049851,
+        "ece": 0.44024471282562805,
+        "mean_confidence": 0.9034246206283569,
+        "brier": 0.9504178166389465
+      },
+      {
+        "severity": 3,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5425922686723806,
+        "ece": 0.39628793605979096,
+        "mean_confidence": 0.938880205154419,
+        "brier": 0.8355900645256042
+      },
+      {
+        "severity": 3,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.04810215147804793,
+        "ece": 0.9518343099706215,
+        "mean_confidence": 0.9999364614486694,
+        "brier": 1.9036650657653809
+      },
+      {
+        "severity": 3,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.18296309253104776,
+        "ece": 0.40875300420984134,
+        "mean_confidence": 0.5917160511016846,
+        "brier": 1.154629111289978
+      },
+      {
+        "severity": 3,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5973412629001225,
+        "ece": 0.34548446034058955,
+        "mean_confidence": 0.9428255558013916,
+        "brier": 0.7315146923065186
+      }
+    ],
+    "cnn2d": [
+      {
+        "severity": 1,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      },
+      {
+        "severity": 1,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.5572852894874935,
+        "ece": 0.31447684158858913,
+        "mean_confidence": 0.8716702461242676,
+        "brier": 0.73627108335495
+      },
+      {
+        "severity": 1,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5704040580724156,
+        "ece": 0.3019045531666319,
+        "mean_confidence": 0.872308611869812,
+        "brier": 0.7096652984619141
+      },
+      {
+        "severity": 1,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.28091656463179987,
+        "ece": 0.7177549717579352,
+        "mean_confidence": 0.9985606074333191,
+        "brier": 1.4360870122909546
+      },
+      {
+        "severity": 1,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.14115794997376246,
+        "ece": 0.7404848015665987,
+        "mean_confidence": 0.881642758846283,
+        "brier": 1.5395832061767578
+      },
+      {
+        "severity": 1,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      },
+      {
+        "severity": 2,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      },
+      {
+        "severity": 2,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.49606436942452337,
+        "ece": 0.35926149000711993,
+        "mean_confidence": 0.8553259372711182,
+        "brier": 0.8393917679786682
+      },
+      {
+        "severity": 2,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5460906069616932,
+        "ece": 0.3143491872555521,
+        "mean_confidence": 0.8604398965835571,
+        "brier": 0.7406446933746338
+      },
+      {
+        "severity": 2,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.03603288437991954,
+        "ece": 0.9639671156200804,
+        "mean_confidence": 1.0,
+        "brier": 1.9279342889785767
+      },
+      {
+        "severity": 2,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.12576526150078712,
+        "ece": 0.8173084435021729,
+        "mean_confidence": 0.9430737495422363,
+        "brier": 1.6654399633407593
+      },
+      {
+        "severity": 2,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      },
+      {
+        "severity": 3,
+        "stage_index": 0,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      },
+      {
+        "severity": 3,
+        "stage_index": 1,
+        "kind": "gaussian",
+        "oa": 0.4198005947175092,
+        "ece": 0.4229718141253853,
+        "mean_confidence": 0.8427724242210388,
+        "brier": 0.9607738852500916
+      },
+      {
+        "severity": 3,
+        "stage_index": 2,
+        "kind": "stripe",
+        "oa": 0.5555361203428372,
+        "ece": 0.31756313824144844,
+        "mean_confidence": 0.8730993270874023,
+        "brier": 0.7473082542419434
+      },
+      {
+        "severity": 3,
+        "stage_index": 3,
+        "kind": "dead",
+        "oa": 0.06699317824033584,
+        "ece": 0.9179944581495042,
+        "mean_confidence": 0.9849876165390015,
+        "brier": 1.8442742824554443
+      },
+      {
+        "severity": 3,
+        "stage_index": 4,
+        "kind": "mixed",
+        "oa": 0.06331992303655763,
+        "ece": 0.8826265015373994,
+        "mean_confidence": 0.9459463953971863,
+        "brier": 1.7936557531356812
+      },
+      {
+        "severity": 3,
+        "stage_index": 5,
+        "kind": "clean",
+        "oa": 0.5635822984082561,
+        "ece": 0.3107075116549711,
+        "mean_confidence": 0.8742898106575012,
+        "brier": 0.7243726253509521
+      }
+    ]
+  }
+}

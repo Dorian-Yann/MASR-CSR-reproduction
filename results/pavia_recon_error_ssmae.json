@@ -1,0 +1,149 @@
+{
+  "dataset": "pavia",
+  "rows": [
+    {
+      "kind": "dead",
+      "severity": 1,
+      "masked_entries": 6002,
+      "mae_median": 235.8184814453125,
+      "mae_msae": 978.6692504882812,
+      "mae_ssmae": 336.6380310058594,
+      "rmse_median": 62.2214241027832,
+      "rmse_msae": 295.5310974121094,
+      "rmse_ssmae": 303.35443115234375,
+      "corrupted_mae": 31621.046875
+    },
+    {
+      "kind": "dead",
+      "severity": 2,
+      "masked_entries": 12004,
+      "mae_median": 776.3760375976562,
+      "mae_msae": 869.7740478515625,
+      "mae_ssmae": 315.63262939453125,
+      "rmse_median": 292.7662658691406,
+      "rmse_msae": 262.0641174316406,
+      "rmse_ssmae": 280.4269104003906,
+      "corrupted_mae": 34763.51953125
+    },
+    {
+      "kind": "dead",
+      "severity": 3,
+      "masked_entries": 18005,
+      "mae_median": 435.3888854980469,
+      "mae_msae": 825.8165893554688,
+      "mae_ssmae": 362.5177307128906,
+      "rmse_median": 160.9070281982422,
+      "rmse_msae": 250.12107849121094,
+      "rmse_ssmae": 284.9955749511719,
+      "corrupted_mae": 32647.884765625
+    },
+    {
+      "kind": "stripe",
+      "severity": 1,
+      "masked_entries": 6,
+      "mae_median": 631.6666870117188,
+      "mae_msae": 12558.0283203125,
+      "mae_ssmae": 41750.625,
+      "rmse_median": 181.11322021484375,
+      "rmse_msae": 4619.208984375,
+      "rmse_ssmae": 11509.47265625,
+      "corrupted_mae": 424.5747985839844
+    },
+    {
+      "kind": "stripe",
+      "severity": 2,
+      "masked_entries": 1,
+      "mae_median": 258.0,
+      "mae_msae": 11749.341796875,
+      "mae_ssmae": 41715.39453125,
+      "rmse_median": 68.38494110107422,
+      "rmse_msae": 4480.71337890625,
+      "rmse_ssmae": 11503.490234375,
+      "corrupted_mae": 439.87548828125
+    },
+    {
+      "kind": "stripe",
+      "severity": 3,
+      "masked_entries": 4,
+      "mae_median": 549.5,
+      "mae_msae": 12442.26953125,
+      "mae_ssmae": 42225.37109375,
+      "rmse_median": 152.3917694091797,
+      "rmse_msae": 4625.89208984375,
+      "rmse_ssmae": 11574.7861328125,
+      "corrupted_mae": 513.278076171875
+    },
+    {
+      "kind": "offset",
+      "severity": 1,
+      "masked_entries": 3,
+      "mae_median": 552.8333129882812,
+      "mae_msae": 13154.1865234375,
+      "mae_ssmae": 42342.70703125,
+      "rmse_median": 151.16078186035156,
+      "rmse_msae": 4876.24560546875,
+      "rmse_ssmae": 11570.8671875,
+      "corrupted_mae": 3829.046142578125
+    },
+    {
+      "kind": "offset",
+      "severity": 2,
+      "masked_entries": 6,
+      "mae_median": 7447.91650390625,
+      "mae_msae": 11891.3564453125,
+      "mae_ssmae": 42580.72265625,
+      "rmse_median": 2355.224365234375,
+      "rmse_msae": 4323.806640625,
+      "rmse_ssmae": 11598.5927734375,
+      "corrupted_mae": 13483.1787109375
+    },
+    {
+      "kind": "offset",
+      "severity": 3,
+      "masked_entries": 8,
+      "mae_median": 6946.14697265625,
+      "mae_msae": 12549.7021484375,
+      "mae_ssmae": 43253.0546875,
+      "rmse_median": 4494.59228515625,
+      "rmse_msae": 4635.2412109375,
+      "rmse_ssmae": 11778.0341796875,
+      "corrupted_mae": 12694.0
+    },
+    {
+      "kind": "mixed",
+      "severity": 1,
+      "masked_entries": 4025,
+      "mae_median": 1290.35205078125,
+      "mae_msae": 901.3992309570312,
+      "mae_ssmae": 1367.41650390625,
+      "rmse_median": 996.6673583984375,
+      "rmse_msae": 478.6907043457031,
+      "rmse_ssmae": 1109.07861328125,
+      "corrupted_mae": 28650.81640625
+    },
+    {
+      "kind": "mixed",
+      "severity": 2,
+      "masked_entries": 6026,
+      "mae_median": 3254.508056640625,
+      "mae_msae": 1924.6697998046875,
+      "mae_ssmae": 3755.896728515625,
+      "rmse_median": 1123.3543701171875,
+      "rmse_msae": 601.02880859375,
+      "rmse_ssmae": 1269.231201171875,
+      "corrupted_mae": 25939.85546875
+    },
+    {
+      "kind": "mixed",
+      "severity": 3,
+      "masked_entries": 8026,
+      "mae_median": 3409.5126953125,
+      "mae_msae": 2383.67138671875,
+      "mae_ssmae": 3629.147705078125,
+      "rmse_median": 1076.956298828125,
+      "rmse_msae": 681.8961181640625,
+      "rmse_ssmae": 1141.2911376953125,
+      "corrupted_mae": 40486.7578125
+    }
+  ]
+}

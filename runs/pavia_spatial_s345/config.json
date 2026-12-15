@@ -1,0 +1,7 @@
+{
+  "dataset": "pavia",
+  "seed": 345,
+  "epochs": 100,
+  "limit_test": 12000,
+  "out_dir": "runs/pavia_spatial_s345"
+}
