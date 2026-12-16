@@ -1,8 +1,8 @@
 # Reproduction Package — Mask-Aware Spectral Reconstruction for Continual HSI Classification
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25082340.svg)](https://doi.org/10.5281/zenodo.25082340)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262120.svg)](https://doi.org/10.5281/zenodo.25262120)
 
-GitHub mirror of the Zenodo archive [10.5281/zenodo.25082340](https://doi.org/10.5281/zenodo.25082340) (concept DOI: [10.5281/zenodo.24910669](https://doi.org/10.5281/zenodo.24910669)). Paper manuscript sources are intentionally excluded from this mirror (see `.gitignore`).
+GitHub mirror of the Zenodo archive [10.5281/zenodo.25262121](https://doi.org/10.5281/zenodo.25262121) (concept DOI: [10.5281/zenodo.25262120](https://doi.org/10.5281/zenodo.25262120)). Paper manuscript sources are intentionally excluded from this mirror (see `.gitignore`).
 
 Version 6 (2026-12-06). This archive supports the manuscript
 **"Mask-Aware Spectral Reconstruction for Continual Hyperspectral Image
